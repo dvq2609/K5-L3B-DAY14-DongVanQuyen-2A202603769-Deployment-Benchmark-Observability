@@ -1,10 +1,10 @@
 # Deployment Information — Day 14 Final Project
 
 ## Public URL
-https://<YOUR-DEPLOYED-URL>
+https://lab-day14-agent.onrender.com
 
 ## Platform
-Railway / Render *(chọn nền tảng bạn deploy)*
+Render (Web Service `Docker` + Render Key Value `Valkey 8 / Redis`, Region `Singapore`)
 
 ## Environment Variables Set (trên Cloud Dashboard — không ghi giá trị thật vào Git)
 - `PORT` (tự động cấp bởi nền tảng)
@@ -18,7 +18,7 @@ Railway / Render *(chọn nền tảng bạn deploy)*
 
 Đặt biến môi trường local trước khi chạy:
 ```bash
-export BASE="https://<YOUR-DEPLOYED-URL>"
+export BASE="https://lab-day14-agent.onrender.com"
 export AGENT_API_KEY="<YOUR_API_KEY>"
 ```
 
